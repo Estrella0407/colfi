@@ -32,6 +32,15 @@ The project is organized into the following packages:
 *   **ui:** Contains all the UI components, including screens, view models, and themes.
 *   **di:** Handles dependency injection.
 
+## System Screenshot
+
+The following screenshot demonstrates the user interface of PetHub, which provides a convenient platform for pet owners to explore different pet care services.
+
+<p align="center">
+  <img src="Colfi.png" width="800" alt="PetHub System Interface">
+</p>
+
+
 ## How to Build
 
 1.  Clone the repository:
